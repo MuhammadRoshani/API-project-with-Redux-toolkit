@@ -1,0 +1,20 @@
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgb(255, 255, 255);
+    height: 100px;
+}
+
+.footer p{
+    margin: 0;
+    padding-top: 10px;
+}
+
+/* dark mode : */
+
+.footer.dark{
+    background: var(--bg-dark-200);
+   color: var(--text-dark-100);
+}

@@ -1,0 +1,12 @@
+.about{
+    line-height: 40px;
+    margin-top: 20px;
+}
+
+/* dark mode : */
+
+.about.dark{
+    background: var(--bg-dark-200);
+   color: var(--text-dark-100);
+}
+
